@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "FixFlow",
+    "slug": "fixflow-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "splash": {
+      "backgroundColor": "#14b8a6"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#14b8a6"
+      }
+    }
+  }
+}
